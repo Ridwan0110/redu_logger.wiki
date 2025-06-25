@@ -1,0 +1,1 @@
+# Welcome to the redu_logger wiki!
