@@ -1,5 +1,3 @@
-# Multi-Log
-
 ***
 > **Version of 'redu_logger.py' is <ins>1.0.5</ins> when writing this.**
 
@@ -86,3 +84,43 @@ logger = redu_logger.RemoteLogger(
 ~~~~
 
 Read the comments on the code snippet above to understand how you can maintain the folder structure.
+
+If everything is done correctly, you should now have a working Multi-Log in your application. This is really easy to set up. Much easier than it looks in this wiki page.
+
+## How does it work
+
+Now I will not explain everything here. The source code is properly commented, and it should be pretty easy to understand the code. But here is a relevant part of the code from the source:
+
+```
+# Multi-Log Variables
+
+        self.local_multi_log = local_multi_log
+        if self.local_multi_log:
+            self.launch_id_path = Utilities.generate_launch_id_path(self.local_log_path)
+            self.launch_id_file = os.path.join(self.launch_id_path, "launch_id.txt")
+
+            # Only the main instances should handle the launch ID file
+            """
+            Explanation of the code block: Programmatically assigns one launch ID to the main instance and reads it 
+            for non-main instances and writes the next used launch ID to the file.
+            """
+            if self.is_main:
+                try:  # Increment the launch ID for main instances
+                    with open(self.launch_id_file, 'r+') as f:
+                        self.launch_id = int(f.read() or '1')  # Use 1 if file is empty
+                        f.seek(0)
+                        f.write(str(self.launch_id + 1))
+                        f.truncate()
+                except FileNotFoundError:
+                    with open(self.launch_id_file, 'w') as f:
+                        self.launch_id = 1
+                        f.write(str(self.launch_id + 1))
+            else:
+                try:  # Does not increment the launch ID for non-main instances
+                    with open(self.launch_id_file, 'r') as f:
+                        self.launch_id = int(f.read().strip() or '1')
+                except FileNotFoundError:
+                    self.launch_id = 1
+```
+
+This code snippet is during the initialization or inside `__init__` of the `RemoteLogger` class. This is the main logic behind Multi-Log, and it's pretty basic and self-explanatory. Though you will have a better understanding if you read the source code.
