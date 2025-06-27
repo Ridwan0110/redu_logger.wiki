@@ -1,7 +1,7 @@
 ***
 > **Version of 'redu_logger.py' is <ins>1.0.5</ins> when writing this.**
 
-## Introduction
+# Introduction
 
 Multi-Log is a feature I added to this module for logging to multiple files locally. For example, you have multiple scripts that need logging. Now this simple module can log for all different scripts, but how would you organize them and track which logs are for a specific app session?
 
@@ -20,7 +20,7 @@ But when you use Multi-Log, your logs also get another tracking with its naming.
 
 This will ensure that you have the same `launchID` across different files/scripts. This helps you with debugging and tracking which logs are of the same app session by matching the `launchID`. But you need to enable it in a way that we will learn here, as well as how that works.
 
-## Setting up Multi-Log
+# Setting up Multi-Log
 
 > Before setting up Multi-Log, you should get familiar with all the arguments of the RemoteLogger class.
 
@@ -87,7 +87,7 @@ Read the comments on the code snippet above to understand how you can maintain t
 
 If everything is done correctly, you should now have a working Multi-Log in your application. This is really easy to set up. Much easier than it looks in this wiki page.
 
-## How does it work
+# How does it work
 
 Now I will not explain everything here. The source code is properly commented, and it should be pretty easy to understand the code. But here is a relevant part of the code from the source:
 
