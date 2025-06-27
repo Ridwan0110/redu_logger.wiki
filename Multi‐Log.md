@@ -18,7 +18,7 @@ But when you use Multi-Log, your logs also get another tracking with its naming.
 - file2_1_launchID-1.log
 - more...
 
-This will ensure that you have the same `launchID` across different files/scripts. This helps you with debugging and tracking which logs are of the same app session by matching the `launchID`. But you need to enable it in a way that we will learn here, as well as how that works.
+This will ensure that you have the same `launchID` across different files/scripts. This helps you with debugging and tracking which logs are of the same app session by matching the `launchID`. But you need to enable it properly, which we’ll learn below.
 
 # Setting up Multi-Log
 
@@ -86,6 +86,14 @@ logger = redu_logger.RemoteLogger(
 Read the comments on the code snippet above to understand how you can maintain the folder structure.
 
 If everything is done correctly, you should now have a working Multi-Log in your application. This is really easy to set up. Much easier than it looks in this wiki page.
+
+## Common Mistakes When Setting Up Multi-Log
+
+- 🚫 Setting `is_main=True` in more than one file.
+
+- 🚫 Forgetting to include “logs” in the path (e.g., `"file1"` instead of `"logs/file1"`).
+
+- 🚫 Forgetting to call `logger = ...` before logging.
 
 # How does it work
 
