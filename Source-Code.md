@@ -2,6 +2,25 @@
 
 > **Version of 'redu_logger.py' is <ins>1.0.5</ins> when writing this.**
 
+<details>
+<summary><strong>TL;DR - Source Code Overview</strong></summary>
+
+- Source code is in the `redu_logger/redu_logger.py` file of this repository.  
+- Contains two main classes:  
+  - `Utilities`: internal helper methods for file and path handling  
+  - `RemoteLogger`: main logger class for local and remote logging
+
+- `RemoteLogger` features:  
+  - Supports local and remote logging  
+  - Multiple log levels: `info`, `warning`, `error`, `critical`, `debug`, `connection`  
+  - Multi-Log support for coordinating logs across multiple scripts with shared session IDs (`launchID`)  
+  - Customizable options like disabling print, log file names, paths, and extensions
+
+- The code is clean, well-commented, and easy to understand.
+
+</details>
+
+
 # Source Code
 
 The source code can be found on the [home page](https://github.com/Ridwan0110/redu_logger) of this repository. The source code is inside the folder called "redu_logger", and inside it, you will find a file called "redu_logger.py". That's the main module.
@@ -179,4 +198,4 @@ This method is a level of log. This level is _**"connection"**_.
 
 ***
 
-So this is the source code of the redu_logger in-depth. I hope the documentation was clear enough to understand. I am not the best teacher, but this is the best I can do in a language that is not my native language.
+So this is the in-depth explanation of the source code of redu_logger. I hope this documentation is clear and helpful. I'm not a professional teacher, but I’ve done my best to explain everything as clearly as possible — and especially in a language that’s not my native one. Thank you for reading.
