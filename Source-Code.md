@@ -5,6 +5,8 @@
 <details>
 <summary><strong>TL;DR - Source Code Overview</strong></summary>
 
+# TL;DR - Source Code Overview
+
 - Source code is in the `redu_logger/redu_logger.py` file of this repository.  
 - Contains two main classes:  
   - `Utilities`: internal helper methods for file and path handling  
