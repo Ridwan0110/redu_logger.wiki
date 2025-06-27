@@ -1,28 +1,31 @@
 ***
 > **Version of 'redu_logger.py' is <ins>1.0.5</ins> when writing this.**
 
-# TL;DR (For returning or power users)
+<details>
+<summary><strong>TL;DR - Multi-Log Overview</strong></summary>
 
-Multi-Log lets you log to multiple files across different scripts while keeping the same launch ID to track app sessions.
+- Multi-Log allows logging to **multiple files across scripts** with a shared `launchID` to track a single app session.
 
-In your main script, set:
+### In the main script:
+- Set `is_main=True`
+- Set `local_multi_log=True`
 
-- `is_main=True`
-- `local_multi_log=True`
+### In other scripts:
+- Just set `local_multi_log=True`  
+  (Leave `is_main` unset — defaults to False)
 
-In other scripts, set:
+### 📁 Folder structure tips:
+- Use `logs/script_name` as `local_log_path`
+- Root directory must be named **`logs`**
 
-- `local_multi_log=True` (leave `is_main` out)
-
-Use a path like `"logs/script_name"` for local_log_path.
-The root logs folder must be named `logs`.
-
-**Result:** All log files for the same app session will have the same `launchID`, like:
-
+### Example log filenames:
 ```
 script1_3_launchID-2.log
 script2_3_launchID-2.log
 ```
+
+All files sharing the same `launchID` belong to the same app session.
+</details>
 
 # Introduction
 
