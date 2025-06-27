@@ -130,5 +130,6 @@ Now I will not explain everything here. The source code is properly commented, a
                 except FileNotFoundError:
                     self.launch_id = 1
 ```
+[Source: RemoteLogger.__init__ Multi-Log logic](https://github.com/Ridwan0110/redu_logger/blob/redu-dev/redu_logger/redu_logger.py#L130-L158)
 
 This code snippet is during the initialization or inside `__init__` of the `RemoteLogger` class. This is the main logic behind Multi-Log, and it's pretty basic and self-explanatory. Though you will have a better understanding if you read the source code.
