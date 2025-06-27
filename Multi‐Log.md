@@ -4,6 +4,8 @@
 <details>
 <summary><strong>TL;DR - Multi-Log Overview</strong></summary>
 
+## TL;DR - Multi-Log Overview
+
 - Multi-Log allows logging to **multiple files across scripts** with a shared `launchID` to track a single app session.
 
 ### In the main script:
