@@ -59,7 +59,7 @@ Arguments:
 
 - `path`_**(type: Any, Positional Argument)**_ - A path to check
 
-This method checks if the provided path exists. If the provided path does not exist, it creates the Path. This method uses `Path` from `pathlib` to do these actions.
+This method checks if the provided path exists. If the provided path does not exist, it creates a folder on the path. This method uses `Path` from `pathlib` to do these actions.
 
 ### Method `exists_file()`:
 
