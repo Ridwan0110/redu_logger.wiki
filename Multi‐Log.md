@@ -54,7 +54,7 @@ This will ensure that you have the same `launchID` across different files/script
 
 # Setting up Multi-Log
 
-> Before setting up Multi-Log, you should get familiar with all the arguments of the RemoteLogger class.
+> Before setting up Multi-Log, you should get familiar with all the arguments of the [RemoteLogger class](https://github.com/Ridwan0110/redu_logger/wiki/Source-Code#class-remotelogger).
 
 You will need to ensure these arguments are set up correctly when initializing the logger in your script.
 
