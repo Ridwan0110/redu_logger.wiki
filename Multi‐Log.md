@@ -117,7 +117,7 @@ logger = redu_logger.RemoteLogger(
 
 Read the comments on the code snippet above to understand how you can maintain the folder structure.
 
-If everything is done correctly, you should now have a working Multi-Log in your application. This is really easy to set up. Much easier than it looks in this wiki page.
+If everything is done correctly, you should now have a working Multi-Log in your application. This is really easy to set up. Much easier than it looks in this Wiki page.
 
 ## Common Mistakes When Setting Up Multi-Log
 
