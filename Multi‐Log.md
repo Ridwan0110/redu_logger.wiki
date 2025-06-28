@@ -8,19 +8,19 @@
 
 - Multi-Log allows logging to **multiple files across scripts** with a shared `launchID` to track a single app session.
 
-### In the main script:
+## In the main script
 - Set `is_main=True`
 - Set `local_multi_log=True`
 
-### In other scripts:
+## In other scripts
 - Just set `local_multi_log=True`  
   (Leave `is_main` unset — defaults to False)
 
-### 📁 Folder structure tips:
+## 📁 Folder structure tips
 - Use `logs/script_name` as `local_log_path`
 - Root directory must be named **`logs`**
 
-### Example log filenames:
+## Example log filenames
 ```
 script1_3_launchID-2.log
 script2_3_launchID-2.log
